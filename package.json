@@ -9,7 +9,7 @@
   "repository": { "type": "git", "url": "git+https://github.com/SivanCola/magpie-agent-pi-roam-plus.git" },
   "homepage": "https://github.com/SivanCola/magpie-agent-pi-roam-plus#readme",
   "bugs": { "url": "https://github.com/SivanCola/magpie-agent-pi-roam-plus/issues" },
-  "files": ["pi-roam-plus.agent.js", "LICENSE", "README.md"],
+  "files": ["pi-roam-plus.agent.js", "LICENSE", "README.md", "README.zh-CN.md"],
   "magpie": {
     "name": "Pi Roam Plus",
     "summary": {

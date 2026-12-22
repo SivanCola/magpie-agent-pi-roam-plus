@@ -1,0 +1,28 @@
+{
+  "name": "@sivancola/magpie-agent-pi-roam-plus",
+  "version": "0.1.0",
+  "description": "Sync Magpie models, token limits, images, thinking levels and pricing to Pi Roam.",
+  "type": "module",
+  "keywords": ["magpie", "magpie-plugin", "magpie-agent", "pi-roam"],
+  "license": "MIT",
+  "author": "SivanCola",
+  "repository": { "type": "git", "url": "git+https://github.com/SivanCola/magpie-agent-pi-roam-plus.git" },
+  "homepage": "https://github.com/SivanCola/magpie-agent-pi-roam-plus#readme",
+  "bugs": { "url": "https://github.com/SivanCola/magpie-agent-pi-roam-plus/issues" },
+  "files": ["pi-roam-plus.agent.js", "LICENSE", "README.md"],
+  "magpie": {
+    "name": "Pi Roam Plus",
+    "summary": {
+      "en": "Sync Magpie models to Pi Roam on macOS with each model’s context window, output limit, image support, thinking levels and prices.",
+      "zh": "将 Magpie 模型同步到 macOS 版 Pi Roam，按模型设置上下文窗口、输出上限、图片输入、推理档位和价格。"
+    },
+    "agent": "./pi-roam-plus.agent.js",
+    "icon": "https://radius.earendil.com/assets/pi/favicon.svg"
+  },
+  "scripts": {
+    "check": "node --check pi-roam-plus.agent.js",
+    "test": "node --test test/*.test.mjs",
+    "test:magpie": "node scripts/acceptance.mjs",
+    "test:pi": "node scripts/pi-roam.mjs"
+  }
+}

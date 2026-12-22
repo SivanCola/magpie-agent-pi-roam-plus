@@ -5,6 +5,7 @@
   "type": "module",
   "keywords": ["magpie", "magpie-plugin", "magpie-agent", "pi-roam"],
   "license": "MIT",
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
   "author": "SivanCola",
   "repository": { "type": "git", "url": "git+https://github.com/SivanCola/magpie-agent-pi-roam-plus.git" },
   "homepage": "https://github.com/SivanCola/magpie-agent-pi-roam-plus#readme",

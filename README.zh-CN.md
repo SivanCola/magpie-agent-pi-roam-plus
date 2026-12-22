@@ -10,17 +10,17 @@ Pi Roam Plus 将 Magpie 的可见模型同步到 macOS 版 Pi Roam 的 default �
 
 在 Magpie 的「扩展 → 插件 → 发现」搜索 **Pi Roam Plus**，确认作者为 **SivanCola** 后安装。若已从本地目录安装，请先用 `magpie plugin off <本地插件目录的绝对路径>` 停用本地副本。
 
-也可以在终端直接从 GitHub 安装并连接。
+也可以在终端从 [npm](https://www.npmjs.com/package/@sivancola/magpie-agent-pi-roam-plus) 安装并连接。
 
 ```sh
-magpie plugin add github:SivanCola/magpie-agent-pi-roam-plus
+magpie plugin add @sivancola/magpie-agent-pi-roam-plus
 magpie pi-roam magpie
 magpie pi-roam
 ```
 
 也可以在 Magpie 的 Agents 页面连接 Pi Roam Plus。连接后在 Pi Roam 里选用 magpie 下的模型。模型可见范围仍由 Magpie 管理。保留原会话和默认模型选择。历史回答里提到的旧上限不会自动改写，以状态栏读数为准。
 
-从本地源码安装时，请进入插件目录，将第一条命令换成 `magpie plugin add "$PWD"`，并保留该目录。
+从 GitHub 安装时，将第一条命令换成 `magpie plugin add github:SivanCola/magpie-agent-pi-roam-plus`。从本地源码安装时，请进入插件目录，将第一条命令换成 `magpie plugin add "$PWD"`，并保留该目录。
 
 ## 同步规则
 
@@ -41,10 +41,10 @@ Pi Roam 拒绝空的兼容提供商。没有有效模型时插件会报错并停
 
 ## 断开与回退
 
-只断开时执行 `magpie pi-roam disconnect`。Magpie 会恢复连接前的条目。要从 GitHub 版切回原先已安装的插件，执行以下命令。若用本地版，请把第一行的 GitHub 地址换成插件目录的绝对路径。
+只断开时执行 `magpie pi-roam disconnect`。Magpie 会恢复连接前的条目。要切回原先已安装的插件，执行以下命令。若安装了固定版本、GitHub 版或本地版，请把第一行的包名换成 `magpie plugin list` 中显示的准确标识。
 
 ```sh
-magpie plugin off github:SivanCola/magpie-agent-pi-roam-plus
+magpie plugin off @sivancola/magpie-agent-pi-roam-plus@latest
 magpie plugin on magpie-agent-pi-roam@latest
 magpie pi-roam magpie
 ```

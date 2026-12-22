@@ -11,14 +11,14 @@ Pi Roam Plus syncs the models you share in [Magpie](https://github.com/yetone/ma
 In Magpie, open **Extensions → Plugins → Discover**, search for **Pi Roam Plus** by **SivanCola**, then install it. Connect Pi Roam Plus on the **Agents** page. You can also install and connect from the terminal.
 
 ```sh
-magpie plugin add github:SivanCola/magpie-agent-pi-roam-plus
+magpie plugin add @sivancola/magpie-agent-pi-roam-plus
 magpie pi-roam magpie
 magpie pi-roam
 ```
 
 In Pi Roam, choose a model under **magpie** and check the context meter in the status bar. Existing sessions and the default model selection stay intact. Earlier chat messages may still mention the old limit.
 
-To install from a local checkout, replace the first command with `magpie plugin add "$PWD"` in the plugin directory. Keep the directory in place. The plugin has no additional runtime dependencies.
+The command above installs the [npm package](https://www.npmjs.com/package/@sivancola/magpie-agent-pi-roam-plus). To install directly from GitHub, replace the first command with `magpie plugin add github:SivanCola/magpie-agent-pi-roam-plus`. For a local checkout, run `magpie plugin add "$PWD"` in the plugin directory and keep it in place. The plugin has no additional runtime dependencies.
 
 ## What gets synced
 
@@ -41,10 +41,10 @@ Pi Roam rejects an empty compatible provider. If no valid models are visible, th
 
 ## Disconnect or switch back
 
-Run `magpie pi-roam disconnect` to restore the previous provider. To return to the original plugin if it’s still installed, run the following commands. For a local installation, use the absolute directory path in the first command.
+Run `magpie pi-roam disconnect` to restore the previous provider. To return to the original plugin if it’s still installed, run the following commands. Use the exact identifier from `magpie plugin list` in the first command if you installed a pinned version, a GitHub repository or a local directory.
 
 ```sh
-magpie plugin off github:SivanCola/magpie-agent-pi-roam-plus
+magpie plugin off @sivancola/magpie-agent-pi-roam-plus@latest
 magpie plugin on magpie-agent-pi-roam@latest
 magpie pi-roam magpie
 ```
